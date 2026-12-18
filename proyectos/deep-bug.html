@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deep Bug — Desire Cuevas Romero</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="detail-topbar">
+      <a href="../index.html#proyectos" class="btn btn-outline-rose">← Volver a proyectos</a>
+      <div class="detail-actions">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-violet">Código en GitHub</a>
+        <a href="#demo" class="btn btn-primary btn-primary-violet">Abrir Demo en vivo ↗</a>
+      </div>
+    </div>
+
+    <header class="detail-hero">
+      <p class="project-meta">Inteligencia Artificial &amp; Biomonitoreo · Móvil y Web</p>
+      <h1 class="detail-title">Deep Bug</h1>
+      <p class="detail-lead">
+        Solución tecnológica integral orientada al monitoreo y evaluación de la calidad del agua mediante el índice BMWP/Mex, integrando clasificación automática con IA en dispositivo móvil y gestión centralizada en plataforma web.
+      </p>
+
+      <div class="tech-tags">
+        <span class="tech-tag tech-tag--rose">Python</span>
+        <span class="tech-tag tech-tag--violet">TensorFlow / Keras</span>
+        <span class="tech-tag tech-tag--rose">MobileNetV3-Large</span>
+        <span class="tech-tag tech-tag--violet">Kotlin</span>
+        <span class="tech-tag tech-tag--rose">TensorFlow Lite</span>
+        <span class="tech-tag tech-tag--violet">MongoDB</span>
+      </div>
+
+      <div id="demo" class="demo-callout">
+        <div>
+          <strong>Demo interactiva: </strong>
+          <span class="demo-callout-url">https://deep-bug-demo.ejemplo.dev (reemplazar por tu enlace)</span>
+        </div>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-violet">Ir a la demo ↗</a>
+      </div>
+    </header>
+
+    <section class="detail-section">
+      <h2>Video de funcionamiento</h2>
+      <div class="video-frame">
+        <img src="../assets/images/proyecto-deep-bug.jpg" alt="Vista previa del video de Deep Bug (ejemplo)" />
+        <div class="video-play-badge">
+          <div class="video-play-circle" aria-hidden="true">▶</div>
+          <span class="video-note">Espacio reservado para video demostrativo de Deep Bug (.mp4 o YouTube/Loom)</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="detail-grid-2">
+      <section class="detail-section">
+        <h2>Descripción general</h2>
+        <p>
+          Deep Bug es un prototipo de sistema computacional desarrollado para apoyar a especialistas en el monitoreo y evaluación de la calidad del agua mediante el análisis de macroinvertebrados acuáticos y la aplicación del índice BMWP/Mex.
+        </p>
+        <p>
+          El proyecto está compuesto por dos módulos principales: una aplicación móvil para el trabajo de campo y una plataforma web para la administración, visualización y consulta de la información. Ambos componentes trabajan de manera complementaria, permitiendo digitalizar los protocolos de monitoreo, incorporar herramientas de inteligencia artificial para la identificación de organismos y mantener centralizados los registros generados durante las evaluaciones ambientales.
+        </p>
+
+        <h3>Aplicación móvil (offline-first)</h3>
+        <p>
+          Diseñada para facilitar el trabajo en campo con autenticación de usuarios y protocolos digitales (características fisicoquímicas, condiciones ambientales, clima y muestreo multihábitat). Integra una red neuronal convolucional MobileNetV3-Large optimizada con Transfer Learning y Data Augmentation mediante TensorFlow Lite, ejecutando predicciones para cinco familias de macroinvertebrados directamente en el teléfono sin requerir conexión a Internet. Al recuperar conectividad, sincroniza automáticamente los datos locales con la nube.
+        </p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Plataforma web, integración e impacto</h2>
+        <h3>Plataforma web</h3>
+        <p>
+          Funciona como el entorno central de administración y consulta de los biomonitoreos, permitiendo gestionar proyectos, estaciones de monitoreo, usuarios, colaboradores, protocolos, familias de macroinvertebrados y zonas de evaluación.
+        </p>
+        <ul>
+          <li>Responsable: administra proyectos y estaciones, configura protocolos y catálogos, e invita a colaboradores mediante códigos de acceso.</li>
+          <li>Colaborador: accede a los proyectos invitados y registra información en los protocolos asignados.</li>
+        </ul>
+        <p>
+          Permite consultar registros históricos mediante tablas y visualizaciones geográficas, revisar resultados de cada estación y generar reportes en PDF con información geográfica.
+        </p>
+
+        <h3>Integración y propósito</h3>
+        <p>
+          Los datos capturados en campo, clasificaciones por IA y protocolos se sincronizan para aplicar las puntuaciones correspondientes y obtener automáticamente el índice BMWP/Mex, reduciendo las limitaciones de los procesos tradicionales de biomonitoreo.
+        </p>
+      </section>
+    </div>
+
+    <section class="detail-section">
+      <h2>Tecnologías empleadas</h2>
+      <div class="tech-group">
+        <p class="tech-group-title">Inteligencia artificial</p>
+        <div class="tech-tags">
+          <span class="tech-tag tech-tag--rose">Python</span>
+          <span class="tech-tag tech-tag--violet">TensorFlow</span>
+          <span class="tech-tag tech-tag--rose">Keras</span>
+          <span class="tech-tag tech-tag--violet">MobileNetV3-Large</span>
+          <span class="tech-tag tech-tag--rose">CNN</span>
+          <span class="tech-tag tech-tag--violet">Transfer Learning</span>
+          <span class="tech-tag tech-tag--rose">Data Augmentation</span>
+        </div>
+      </div>
+      <div class="tech-group">
+        <p class="tech-group-title">Desarrollo móvil y frontend web</p>
+        <div class="tech-tags">
+          <span class="tech-tag tech-tag--violet">Kotlin</span>
+          <span class="tech-tag tech-tag--rose">TensorFlow Lite</span>
+          <span class="tech-tag tech-tag--violet">HTML5</span>
+          <span class="tech-tag tech-tag--rose">CSS3</span>
+          <span class="tech-tag tech-tag--violet">JavaScript</span>
+          <span class="tech-tag tech-tag--rose">Bootstrap</span>
+        </div>
+      </div>
+      <div class="tech-group">
+        <p class="tech-group-title">Base de datos y herramientas</p>
+        <div class="tech-tags">
+          <span class="tech-tag tech-tag--rose">MongoDB (NoSQL)</span>
+          <span class="tech-tag tech-tag--violet">Git y GitHub</span>
+          <span class="tech-tag tech-tag--rose">Visual Studio Code</span>
+          <span class="tech-tag tech-tag--violet">Android Studio</span>
+          <span class="tech-tag tech-tag--rose">Vercel</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Imágenes de funcionamiento</h2>
+      <div class="gallery-grid">
+        <figure class="gallery-card">
+          <img src="../assets/images/proyecto-deep-bug.jpg" alt="Plataforma web Deep Bug (ejemplo)" />
+          <figcaption>01 · Gestión de proyectos, estaciones y protocolos ambientales (imagen de ejemplo)</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="../assets/images/proyecto-voxa.jpg" alt="Visualización de resultados BMWP/Mex (ejemplo)" />
+          <figcaption>02 · Consulta histórica de resultados y reportes PDF (imagen de ejemplo)</figcaption>
+        </figure>
+      </div>
+    </section>
+  </div>
+
+  <footer class="container site-footer">
+    <span>© 2026 Desire Cuevas Romero · Ingeniera en Inteligencia Artificial</span>
+    <div class="footer-links">
+      <a href="mailto:desirecuevas.00107@gmail.com">desirecuevas.00107@gmail.com</a>
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

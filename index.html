@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desire Cuevas Romero — Ingeniera en Inteligencia Artificial</title>
+  <meta name="description" content="Portafolio de proyectos de Desire Cuevas Romero, Ingeniera en Inteligencia Artificial y desarrolladora de software." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="./index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Desire Cuevas Romero</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#sobre-mi" class="nav-link">Sobre mí</a>
+        <a href="#proyectos" class="nav-link is-active">Proyectos</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sección Sobre mí -->
+    <section id="sobre-mi" class="container hero">
+      <div class="hero-content">
+        <span class="eyebrow-pill">Ingeniera en Inteligencia Artificial</span>
+        <h1 class="hero-title">Hola, soy Desire Cuevas Romero. Construyo soluciones inteligentes, claras y centradas en las personas.</h1>
+        <p class="hero-bio">
+          Soy Ingeniera en Inteligencia Artificial con enfoque en desarrollo de software full-stack,
+          modelos de aprendizaje automático, aplicaciones móviles e interfaces web cuidadas al detalle.
+          Me apasiona transformar problemas complejos en sistemas funcionales, escalables y con una estética limpia y humana.
+        </p>
+        <div class="hero-actions">
+          <a href="#proyectos" class="btn btn-primary">Ver proyectos ↓</a>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-rose">GitHub</a>
+          <a href="#contacto" class="btn btn-outline-violet">Contacto</a>
+        </div>
+      </div>
+
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-backdrop" aria-hidden="true"></div>
+        <img
+          src="./assets/images/perfil-ejemplo.jpg"
+          alt="Fotografía de ejemplo de Desire Cuevas Romero"
+          class="hero-photo"
+        />
+      </div>
+    </section>
+
+    <!-- Sección Proyectos Relevantes -->
+    <section id="proyectos" class="container projects-section">
+      <div class="section-header">
+        <h2 class="section-title">Proyectos Relevantes</h2>
+        <p class="section-subtitle">
+          Selección de proyectos en Inteligencia Artificial, plataformas web full-stack, aplicaciones móviles y sistemas corporativos.
+          Haz clic en "Ver más" para explorar la arquitectura completa, galería y demo de cada proyecto.
+        </p>
+      </div>
+
+      <div class="projects-list">
+
+        <!-- 1. Voxa -->
+        <article class="project-card project-card--rose" data-carousel>
+          <div class="project-card-header">
+            <div>
+              <p class="project-meta">Comercio Digital P2P y B2B/B2C · Full Stack</p>
+              <h3 class="project-name">Voxa</h3>
+            </div>
+          </div>
+
+          <p class="project-summary">
+            VOXA es una solución tecnológica integral orientada al comercio digital P2P y B2B/B2C, diseñada para conectar proveedores, negocios y compradores dentro de un mismo ecosistema. Integra una plataforma web dinámica con gestión de roles, suscripciones, pagos en línea y analítica visual, junto con un backend asíncrono de alto rendimiento que centraliza publicaciones, conexiones comerciales y control de cuotas para su consulta y operación continua.
+          </p>
+
+          <div class="tech-tags" aria-label="Tecnologías empleadas en Voxa">
+            <span class="tech-tag tech-tag--violet">React 19</span>
+            <span class="tech-tag tech-tag--rose">Vite 8</span>
+            <span class="tech-tag tech-tag--violet">Tailwind CSS 4</span>
+            <span class="tech-tag tech-tag--rose">Python</span>
+            <span class="tech-tag tech-tag--violet">FastAPI (Async)</span>
+            <span class="tech-tag tech-tag--rose">MySQL</span>
+            <span class="tech-tag tech-tag--violet">Stripe</span>
+          </div>
+
+          <div class="carousel-track" aria-label="Galería de Voxa">
+            <figure class="carousel-slide">
+              <img src="./assets/images/proyecto-voxa.jpg" alt="Vista general de la plataforma Voxa (ejemplo)" />
+              <figcaption class="carousel-caption">01 · Plataforma web y panel de analítica comercial (imagen de ejemplo)</figcaption>
+            </figure>
+            <figure class="carousel-slide carousel-slide--placeholder">
+              <strong>02 · Perfiles comerciales y conexiones B2B/B2C</strong>
+              <span>Espacio listo para agregar captura del catálogo y red de proveedores</span>
+            </figure>
+            <figure class="carousel-slide carousel-slide--placeholder">
+              <strong>03 · Gestión de suscripciones y pasarela Stripe</strong>
+              <span>Espacio listo para agregar captura del flujo de planes y pagos</span>
+            </figure>
+          </div>
+
+          <div class="project-card-footer">
+            <div class="carousel-controls">
+              <button type="button" class="carousel-btn" data-prev aria-label="Imagen anterior de Voxa">‹</button>
+              <div class="carousel-dots">
+                <button type="button" class="carousel-dot is-active" aria-label="Ir a imagen 1"></button>
+                <button type="button" class="carousel-dot" aria-label="Ir a imagen 2"></button>
+                <button type="button" class="carousel-dot" aria-label="Ir a imagen 3"></button>
+              </div>
+              <button type="button" class="carousel-btn" data-next aria-label="Siguiente imagen de Voxa">›</button>
+              <span class="carousel-counter">1 / 3</span>
+            </div>
+
+            <a href="./proyectos/voxa.html" class="btn btn-primary">Ver más →</a>
+          </div>
+        </article>
+
+        <!-- 2. Deep Bug -->
+        <article class="project-card project-card--violet" data-carousel>
+          <div class="project-card-header">
+            <div>
+              <p class="project-meta">Inteligencia Artificial &amp; Biomonitoreo · Móvil y Web</p>
+              <h3 class="project-name">Deep Bug</h3>
+            </div>
+          </div>
+
+          <p class="project-summary">
+            Deep Bug es una solución tecnológica integral orientada al monitoreo y evaluación de la calidad del agua mediante el índice BMWP/Mex. Integra una aplicación móvil con capacidades de inteligencia artificial para la clasificación automática de macroinvertebrados acuáticos, captura digital de protocolos y operación sin conexión a Internet, junto con una plataforma web para la gestión de proyectos, estaciones de monitoreo, usuarios y resultados.
+          </p>
+
+          <div class="tech-tags" aria-label="Tecnologías empleadas en Deep Bug">
+            <span class="tech-tag tech-tag--rose">Python</span>
+            <span class="tech-tag tech-tag--violet">TensorFlow / Keras</span>
+            <span class="tech-tag tech-tag--rose">MobileNetV3-Large</span>
+            <span class="tech-tag tech-tag--violet">Kotlin</span>
+            <span class="tech-tag tech-tag--rose">TensorFlow Lite</span>
+            <span class="tech-tag tech-tag--violet">MongoDB</span>
+            <span class="tech-tag tech-tag--rose">JavaScript</span>
+          </div>
+
+          <div class="carousel-track" aria-label="Galería de Deep Bug">
+            <figure class="carousel-slide">
+              <img src="./assets/images/proyecto-deep-bug.jpg" alt="Vista general de la plataforma Deep Bug (ejemplo)" />
+              <figcaption class="carousel-caption">01 · Plataforma web de gestión de estaciones y protocolos (imagen de ejemplo)</figcaption>
+            </figure>
+            <figure class="carousel-slide carousel-slide--placeholder">
+              <strong>02 · Aplicación móvil con clasificación offline (TFLite)</strong>
+              <span>Espacio listo para agregar captura de predicción en campo</span>
+            </figure>
+            <figure class="carousel-slide carousel-slide--placeholder">
+              <strong>03 · Cálculo automático del índice BMWP/Mex y reportes PDF</strong>
+              <span>Espacio listo para agregar captura de resultados históricos y mapas</span>
+            </figure>
+          </div>
+
+          <div class="project-card-footer">
+            <div class="carousel-controls">
+              <button type="button" class="carousel-btn" data-prev aria-label="Imagen anterior de Deep Bug">‹</button>
+              <div class="carousel-dots">
+                <button type="button" class="carousel-dot is-active" aria-label="Ir a imagen 1"></button>
+                <button type="button" class="carousel-dot" aria-label="Ir a imagen 2"></button>
+                <button type="button" class="carousel-dot" aria-label="Ir a imagen 3"></button>
+              </div>
+              <button type="button" class="carousel-btn" data-next aria-label="Siguiente imagen de Deep Bug">›</button>
+              <span class="carousel-counter">1 / 3</span>
+            </div>
+
+            <a href="./proyectos/deep-bug.html" class="btn btn-primary btn-primary-violet">Ver más →</a>
+          </div>
+        </article>
+
+        <!-- 3. BIA - Bicycle Intelligence Analytics -->
+        <article class="project-card project-card--rose" data-carousel>
+          <div class="project-card-header">
+            <div>
+              <p class="project-meta">Machine Learning &amp; Movilidad Urbana · Web y Móvil</p>
+              <h3 class="project-name">BIA — Bicycle Intelligence Analytics</h3>
+            </div>
+          </div>
+
+          <p class="project-summary">
+            BIA es una solución tecnológica integral orientada a optimizar el balanceo de estaciones en sistemas de bicicletas públicas compartidas. Integra un modelo predictivo de Machine Learning para anticipar la saturación o vaciamiento de cicloestaciones, un motor de incentivos dinámicos, una aplicación móvil para ciclistas y un dashboard web geográfico para monitoreo operativo.
+          </p>
+
+          <div class="tech-tags" aria-label="Tecnologías empleadas en BIA">
+            <span class="tech-tag tech-tag--violet">Python</span>
+            <span class="tech-tag tech-tag--rose">LightGBM</span>
+            <span class="tech-tag tech-tag--violet">React 19</span>
+            <span class="tech-tag tech-tag--rose">Leaflet</span>
+            <span class="tech-tag tech-tag--violet">React Native</span>
+            <span class="tech-tag tech-tag--rose">FastAPI</span>
+            <span class="tech-tag tech-tag--violet">TypeScript</span>
+          </div>
+
+          <div class="carousel-track" aria-label="Galería de BIA">
+            <figure class="carousel-slide">
+              <img src="./assets/images/proyecto-voxa.jpg" alt="Dashboard operativo de BIA (ejemplo)" />
+              <figcaption class="carousel-caption">01 · Dashboard geográfico con mapas de calor y ocupación (imagen de ejemplo)</figcaption>
+            </figure>
+            <figure class="carousel-slide carousel-slide--placeholder">
+              <strong>02 · Modelo predictivo de demanda con LightGBM</strong>
+              <span>Espacio listo para agregar gráfica de predicción por estación</span>
+            </figure>
+            <figure class="carousel-slide carousel-slide--placeholder">
+              <strong>03 · App móvil para ciclistas con incentivos dinámicos</strong>
+              <span>Espacio listo para agregar captura de mapa en tiempo real</span>
+            </figure>
+          </div>
+
+          <div class="project-card-footer">
+            <div class="carousel-controls">
+              <button type="button" class="carousel-btn" data-prev aria-label="Imagen anterior de BIA">‹</button>
+              <div class="carousel-dots">
+                <button type="button" class="carousel-dot is-active" aria-label="Ir a imagen 1"></button>
+                <button type="button" class="carousel-dot" aria-label="Ir a imagen 2"></button>
+                <button type="button" class="carousel-dot" aria-label="Ir a imagen 3"></button>
+              </div>
+              <button type="button" class="carousel-btn" data-next aria-label="Siguiente imagen de BIA">›</button>
+              <span class="carousel-counter">1 / 3</span>
+            </div>
+
+            <a href="./proyectos/bia.html" class="btn btn-primary">Ver más →</a>
+          </div>
+        </article>
+
+        <!-- 4. WePay -->
+        <article class="project-card project-card--violet" data-carousel>
+          <div class="project-card-header">
+            <div>
+              <p class="project-meta">Fintech Restaurantera · Microservicios &amp; Tiempo Real</p>
+              <h3 class="project-name">We Pay</h3>
+            </div>
+          </div>
+
+          <p class="project-summary">
+            WePay es una aplicación web financiera orientada a restaurantes y comensales que agiliza la consulta y división de cuentas compartidas mediante códigos QR. Integra una arquitectura basada en microservicios con un API Gateway unificado, comunicación bidireccional en tiempo real mediante WebSockets y paneles administrativos con analítica operativa por sucursal.
+          </p>
+
+          <div class="tech-tags" aria-label="Tecnologías empleadas en We Pay">
+            <span class="tech-tag tech-tag--rose">React</span>
+            <span class="tech-tag tech-tag--violet">JavaScript</span>
+            <span class="tech-tag tech-tag--rose">WebSockets</span>
+            <span class="tech-tag tech-tag--violet">Microservicios</span>
+            <span class="tech-tag tech-tag--rose">API Gateway</span>
+            <span class="tech-tag tech-tag--violet">FastAPI / Node.js</span>
+            <span class="tech-tag tech-tag--rose">PostgreSQL</span>
+          </div>
+
+          <div class="carousel-track" aria-label="Galería de We Pay">
+            <figure class="carousel-slide">
+              <img src="./assets/images/proyecto-sistemas.jpg" alt="Vista general de We Pay (ejemplo)" />
+              <figcaption class="carousel-caption">01 · Vista del comensal y división de cuenta por QR (imagen de ejemplo)</figcaption>
+            </figure>
+            <figure class="carousel-slide carousel-slide--placeholder">
+              <strong>02 · Sincronización en vivo vía WebSockets</strong>
+              <span>Espacio listo para agregar captura de mesa compartida en tiempo real</span>
+            </figure>
+            <figure class="carousel-slide carousel-slide--placeholder">
+              <strong>03 · Panel administrativo por sucursal</strong>
+              <span>Espacio listo para agregar captura de métricas y mesas activas</span>
+            </figure>
+          </div>
+
+          <div class="project-card-footer">
+            <div class="carousel-controls">
+              <button type="button" class="carousel-btn" data-prev aria-label="Imagen anterior de We Pay">‹</button>
+              <div class="carousel-dots">
+                <button type="button" class="carousel-dot is-active" aria-label="Ir a imagen 1"></button>
+                <button type="button" class="carousel-dot" aria-label="Ir a imagen 2"></button>
+                <button type="button" class="carousel-dot" aria-label="Ir a imagen 3"></button>
+              </div>
+              <button type="button" class="carousel-btn" data-next aria-label="Siguiente imagen de We Pay">›</button>
+              <span class="carousel-counter">1 / 3</span>
+            </div>
+
+            <a href="./proyectos/we-pay.html" class="btn btn-primary btn-primary-violet">Ver más →</a>
+          </div>
+        </article>
+
+        <!-- 5. Digital Check-In -->
+        <article class="project-card project-card--rose" data-carousel>
+          <div class="project-card-header">
+            <div>
+              <p class="project-meta">SaaS Multi-Tenant · Biometría &amp; Cloud</p>
+              <h3 class="project-name">Digital Check-In</h3>
+            </div>
+          </div>
+
+          <p class="project-summary">
+            Digital Check-In es una plataforma SaaS multi-tenant orientada al control y gestión de asistencia laboral. Integra una aplicación móvil para el registro diario de colaboradores con autenticación biométrica, una plataforma web administrativa y de consola Root para múltiples empresas, generación automática de reportes en PDF y Excel, y despliegue contenerizado en la nube.
+          </p>
+
+          <div class="tech-tags" aria-label="Tecnologías empleadas en Digital Check-In">
+            <span class="tech-tag tech-tag--violet">React 19</span>
+            <span class="tech-tag tech-tag--rose">TypeScript</span>
+            <span class="tech-tag tech-tag--violet">React Native</span>
+            <span class="tech-tag tech-tag--rose">Python &amp; FastAPI</span>
+            <span class="tech-tag tech-tag--violet">PostgreSQL</span>
+            <span class="tech-tag tech-tag--rose">Docker</span>
+            <span class="tech-tag tech-tag--violet">AWS EC2 / Amplify</span>
+          </div>
+
+          <div class="carousel-track" aria-label="Galería de Digital Check-In">
+            <figure class="carousel-slide">
+              <img src="./assets/images/proyecto-deep-bug.jpg" alt="Panel administrativo de Digital Check-In (ejemplo)" />
+              <figcaption class="carousel-caption">01 · Consola administrativa y gestión de turnos multi-empresa (imagen de ejemplo)</figcaption>
+            </figure>
+            <figure class="carousel-slide carousel-slide--placeholder">
+              <strong>02 · Registro móvil con autenticación biométrica</strong>
+              <span>Espacio listo para agregar captura de check-in biométrico en Expo</span>
+            </figure>
+            <figure class="carousel-slide carousel-slide--placeholder">
+              <strong>03 · Exportación automática a PDF y Excel</strong>
+              <span>Espacio listo para agregar captura de reportes de nómina y asistencia</span>
+            </figure>
+          </div>
+
+          <div class="project-card-footer">
+            <div class="carousel-controls">
+              <button type="button" class="carousel-btn" data-prev aria-label="Imagen anterior de Digital Check-In">‹</button>
+              <div class="carousel-dots">
+                <button type="button" class="carousel-dot is-active" aria-label="Ir a imagen 1"></button>
+                <button type="button" class="carousel-dot" aria-label="Ir a imagen 2"></button>
+                <button type="button" class="carousel-dot" aria-label="Ir a imagen 3"></button>
+              </div>
+              <button type="button" class="carousel-btn" data-next aria-label="Siguiente imagen de Digital Check-In">›</button>
+              <span class="carousel-counter">1 / 3</span>
+            </div>
+
+            <a href="./proyectos/digital-check-in.html" class="btn btn-primary">Ver más →</a>
+          </div>
+        </article>
+
+        <!-- 6. Sistemas Inteligentes -->
+        <article class="project-card project-card--violet" data-carousel>
+          <div class="project-card-header">
+            <div>
+              <p class="project-meta">Sitio Web Corporativo · Frontend Responsivo</p>
+              <h3 class="project-name">Sistemas Inteligentes</h3>
+            </div>
+          </div>
+
+          <p class="project-summary">
+            Desarrollo de un sitio web corporativo para Sistemas Inteligentes, empresa especializada en soluciones de infraestructura tecnológica, redes, videovigilancia, seguridad electrónica y soporte informático. El proyecto fortalece su presencia digital mediante una plataforma moderna, intuitiva y responsiva con catálogo de servicios, productos, cobertura operativa y experiencia empresarial.
+          </p>
+
+          <div class="tech-tags" aria-label="Tecnologías empleadas en Sistemas Inteligentes">
+            <span class="tech-tag tech-tag--rose">React.js</span>
+            <span class="tech-tag tech-tag--violet">JavaScript</span>
+            <span class="tech-tag tech-tag--rose">HTML5</span>
+            <span class="tech-tag tech-tag--violet">CSS3</span>
+            <span class="tech-tag tech-tag--rose">Vite</span>
+            <span class="tech-tag tech-tag--violet">Git / GitHub</span>
+          </div>
+
+          <div class="carousel-track" aria-label="Galería de Sistemas Inteligentes">
+            <figure class="carousel-slide">
+              <img src="./assets/images/proyecto-sistemas.jpg" alt="Sitio web corporativo Sistemas Inteligentes (ejemplo)" />
+              <figcaption class="carousel-caption">01 · Página de inicio y catálogo de soluciones tecnológicas (imagen de ejemplo)</figcaption>
+            </figure>
+            <figure class="carousel-slide carousel-slide--placeholder">
+              <strong>02 · Catálogo de productos y servicios especializados</strong>
+              <span>Espacio listo para agregar captura de secciones CCTV, redes y servidores</span>
+            </figure>
+            <figure class="carousel-slide carousel-slide--placeholder">
+              <strong>03 · Mapa de cobertura geográfica y FAQ</strong>
+              <span>Espacio listo para agregar captura de cobertura y ubicación</span>
+            </figure>
+          </div>
+
+          <div class="project-card-footer">
+            <div class="carousel-controls">
+              <button type="button" class="carousel-btn" data-prev aria-label="Imagen anterior de Sistemas Inteligentes">‹</button>
+              <div class="carousel-dots">
+                <button type="button" class="carousel-dot is-active" aria-label="Ir a imagen 1"></button>
+                <button type="button" class="carousel-dot" aria-label="Ir a imagen 2"></button>
+                <button type="button" class="carousel-dot" aria-label="Ir a imagen 3"></button>
+              </div>
+              <button type="button" class="carousel-btn" data-next aria-label="Siguiente imagen de Sistemas Inteligentes">›</button>
+              <span class="carousel-counter">1 / 3</span>
+            </div>
+
+            <a href="./proyectos/sistemas-inteligentes.html" class="btn btn-primary btn-primary-violet">Ver más →</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="container site-footer">
+    <span>© 2026 Desire Cuevas Romero · Ingeniera en Inteligencia Artificial</span>
+    <div class="footer-links">
+      <a href="mailto:desirecuevas.00107@gmail.com">desirecuevas.00107@gmail.com</a>
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

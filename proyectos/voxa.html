@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voxa — Desire Cuevas Romero</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="detail-topbar">
+      <a href="../index.html#proyectos" class="btn btn-outline-rose">← Volver a proyectos</a>
+      <div class="detail-actions">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-violet">Código en GitHub</a>
+        <a href="#demo" class="btn btn-primary btn-primary-violet">Abrir Demo en vivo ↗</a>
+      </div>
+    </div>
+
+    <header class="detail-hero">
+      <p class="project-meta">Comercio Digital P2P y B2B/B2C · Full Stack</p>
+      <h1 class="detail-title">Voxa</h1>
+      <p class="detail-lead">
+        VOXA es una solución tecnológica integral orientada al comercio digital P2P y B2B/B2C, diseñada para conectar proveedores, negocios y compradores dentro de un mismo ecosistema.
+      </p>
+
+      <div class="tech-tags">
+        <span class="tech-tag tech-tag--violet">React 19</span>
+        <span class="tech-tag tech-tag--rose">Vite 8</span>
+        <span class="tech-tag tech-tag--violet">Tailwind CSS 4</span>
+        <span class="tech-tag tech-tag--rose">Python</span>
+        <span class="tech-tag tech-tag--violet">FastAPI (Async)</span>
+        <span class="tech-tag tech-tag--rose">MySQL</span>
+        <span class="tech-tag tech-tag--violet">Stripe</span>
+      </div>
+
+      <div id="demo" class="demo-callout">
+        <div>
+          <strong>Demo interactiva: </strong>
+          <span class="demo-callout-url">https://voxa-demo.ejemplo.dev (reemplazar por tu enlace)</span>
+        </div>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-violet">Ir a la demo ↗</a>
+      </div>
+    </header>
+
+    <section class="detail-section">
+      <h2>Video de funcionamiento</h2>
+      <div class="video-frame">
+        <img src="../assets/images/proyecto-voxa.jpg" alt="Vista previa del video de Voxa (ejemplo)" />
+        <div class="video-play-badge">
+          <div class="video-play-circle" aria-hidden="true">▶</div>
+          <span class="video-note">Espacio reservado para video demostrativo de Voxa (.mp4 o YouTube/Loom)</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="detail-grid-2">
+      <section class="detail-section">
+        <h2>Descripción general</h2>
+        <p>
+          VOXA es un sistema web full-stack desarrollado para resolver la complejidad operativa de los marketplaces modernos, donde conviven distintos tipos de cuentas (compradores, negocios y proveedores) con privilegios y límites de publicación diferenciados según su nivel de suscripción.
+        </p>
+        <p>
+          El proyecto está compuesto por dos módulos principales desacoplados: una plataforma web interactiva enfocada en la experiencia de usuario y visualización de métricas, y una API REST asíncrona encargada de la lógica de negocio, seguridad, pagos y persistencia de datos. Ambos componentes trabajan de manera complementaria para ofrecer una operación fluida y escalable.
+        </p>
+
+        <h3>Propósito e impacto</h3>
+        <p>
+          VOXA busca eliminar la fricción en la administración de marketplaces multisegmento, automatizando el control de suscripciones, los pagos recurrentes y la interacción directa entre oferta y demanda en una interfaz moderna y responsiva.
+        </p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Plataforma web y backend asíncrono</h2>
+        <h3>Plataforma web</h3>
+        <p>
+          Funciona como el entorno central de interacción para los usuarios y empresas registradas. Cuenta con un sistema de navegación lateral adaptativo y vistas renderizadas condicionalmente que se ajustan tanto a la resolución del dispositivo como al rol y plan activo de cada cuenta.
+        </p>
+        <ul>
+          <li>Perfiles comerciales y conexiones: permite crear publicaciones de productos o servicios, explorar catálogos y establecer redes de conexión directa entre negocios y proveedores.</li>
+          <li>Gestión de suscripciones y pagos: integra flujos de pago y actualización de planes directamente desde la interfaz mediante pasarela Stripe.</li>
+          <li>Analítica visual: incorpora gráficas interactivas para consultar métricas de actividad, alcance de publicaciones y estado de la cuenta.</li>
+        </ul>
+
+        <h3>Backend asíncrono y procesamiento</h3>
+        <p>
+          El núcleo del sistema opera sobre endpoints asíncronos diseñados para atender múltiples solicitudes concurrentes sin bloquear el ciclo de ejecución. Cada petición valida tokens de sesión JWT, verifica las cuotas disponibles según el nivel de suscripción del proveedor y ejecuta consultas asíncronas contra la base de datos relacional.
+        </p>
+      </section>
+    </div>
+
+    <section class="detail-section">
+      <h2>Tecnologías empleadas</h2>
+      <div class="tech-group">
+        <p class="tech-group-title">Frontend web</p>
+        <div class="tech-tags">
+          <span class="tech-tag tech-tag--violet">React 19</span>
+          <span class="tech-tag tech-tag--rose">Vite 8</span>
+          <span class="tech-tag tech-tag--violet">Tailwind CSS 4</span>
+          <span class="tech-tag tech-tag--rose">React Router 7</span>
+          <span class="tech-tag tech-tag--violet">Framer Motion</span>
+          <span class="tech-tag tech-tag--rose">Recharts</span>
+          <span class="tech-tag tech-tag--violet">Stripe.js</span>
+          <span class="tech-tag tech-tag--rose">Lucide React</span>
+        </div>
+      </div>
+      <div class="tech-group">
+        <p class="tech-group-title">Backend y seguridad</p>
+        <div class="tech-tags">
+          <span class="tech-tag tech-tag--rose">Python</span>
+          <span class="tech-tag tech-tag--violet">FastAPI (Async)</span>
+          <span class="tech-tag tech-tag--rose">Uvicorn</span>
+          <span class="tech-tag tech-tag--violet">Stripe SDK</span>
+          <span class="tech-tag tech-tag--rose">JWT (python-jose)</span>
+          <span class="tech-tag tech-tag--violet">bcrypt</span>
+          <span class="tech-tag tech-tag--rose">Pydantic</span>
+        </div>
+      </div>
+      <div class="tech-group">
+        <p class="tech-group-title">Base de datos y herramientas</p>
+        <div class="tech-tags">
+          <span class="tech-tag tech-tag--violet">MySQL</span>
+          <span class="tech-tag tech-tag--rose">SQLAlchemy (Asyncio)</span>
+          <span class="tech-tag tech-tag--violet">aiomysql</span>
+          <span class="tech-tag tech-tag--rose">Git y GitHub</span>
+          <span class="tech-tag tech-tag--violet">Visual Studio Code</span>
+          <span class="tech-tag tech-tag--rose">ESLint y PostCSS</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Imágenes de funcionamiento</h2>
+      <div class="gallery-grid">
+        <figure class="gallery-card">
+          <img src="../assets/images/proyecto-voxa.jpg" alt="Panel principal de Voxa (ejemplo)" />
+          <figcaption>01 · Panel de analítica y actividad comercial (imagen de ejemplo)</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="../assets/images/proyecto-sistemas.jpg" alt="Catálogo comercial de Voxa (ejemplo)" />
+          <figcaption>02 · Catálogo de productos y gestión de suscripciones (imagen de ejemplo)</figcaption>
+        </figure>
+      </div>
+    </section>
+  </div>
+
+  <footer class="container site-footer">
+    <span>© 2026 Desire Cuevas Romero · Ingeniera en Inteligencia Artificial</span>
+    <div class="footer-links">
+      <a href="mailto:desirecuevas.00107@gmail.com">desirecuevas.00107@gmail.com</a>
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

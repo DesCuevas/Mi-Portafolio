@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIA — Bicycle Intelligence Analytics — Desire Cuevas Romero</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="detail-topbar">
+      <a href="../index.html#proyectos" class="btn btn-outline-rose">← Volver a proyectos</a>
+      <div class="detail-actions">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-violet">Código en GitHub</a>
+        <a href="#demo" class="btn btn-primary btn-primary-violet">Abrir Demo en vivo ↗</a>
+      </div>
+    </div>
+
+    <header class="detail-hero">
+      <p class="project-meta">Machine Learning &amp; Movilidad Urbana · Web y Móvil</p>
+      <h1 class="detail-title">BIA — Bicycle Intelligence Analytics</h1>
+      <p class="detail-lead">
+        Solución tecnológica integral orientada a optimizar el balanceo de estaciones en sistemas de bicicletas públicas compartidas mediante predicción de demanda e incentivos dinámicos.
+      </p>
+
+      <div class="tech-tags">
+        <span class="tech-tag tech-tag--violet">Python</span>
+        <span class="tech-tag tech-tag--rose">LightGBM</span>
+        <span class="tech-tag tech-tag--violet">React 19</span>
+        <span class="tech-tag tech-tag--rose">Leaflet</span>
+        <span class="tech-tag tech-tag--violet">React Native</span>
+        <span class="tech-tag tech-tag--rose">FastAPI</span>
+        <span class="tech-tag tech-tag--violet">TypeScript</span>
+      </div>
+
+      <div id="demo" class="demo-callout">
+        <div>
+          <strong>Demo interactiva: </strong>
+          <span class="demo-callout-url">https://bia-demo.ejemplo.dev (reemplazar por tu enlace)</span>
+        </div>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-violet">Ir a la demo ↗</a>
+      </div>
+    </header>
+
+    <section class="detail-section">
+      <h2>Video de funcionamiento</h2>
+      <div class="video-frame">
+        <img src="../assets/images/proyecto-voxa.jpg" alt="Vista previa del video de BIA (ejemplo)" />
+        <div class="video-play-badge">
+          <div class="video-play-circle" aria-hidden="true">▶</div>
+          <span class="video-note">Espacio reservado para video demostrativo de BIA (.mp4 o YouTube/Loom)</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="detail-grid-2">
+      <section class="detail-section">
+        <h2>Descripción general</h2>
+        <p>
+          BIA es un sistema inteligente desarrollado para resolver uno de los principales problemas de la movilidad urbana compartida: el desequilibrio espacial de bicicletas durante horas pico, donde las estaciones de zonas habitacionales se vacían mientras los corredores laborales se saturan sin anclajes libres.
+        </p>
+        <p>
+          En lugar de depender únicamente de camiones de redistribución, el sistema combina predicción de capacidad con gamificación e incentivos para que los propios usuarios ayuden a reequilibrar la red. Se compone de tres módulos conectados: un motor predictivo en backend, un panel web de administración y una aplicación móvil.
+        </p>
+
+        <h3>Propósito e impacto</h3>
+        <p>
+          BIA reduce costos logísticos de redistribución física, mejora la disponibilidad de bicicletas para los ciudadanos y demuestra cómo el Machine Learning aplicado a incentivos de usuario puede optimizar la infraestructura urbana.
+        </p>
+      </section>
+
+      <section class="detail-section">
+        <h2>IA, motor de incentivos y plataformas</h2>
+        <h3>Inteligencia artificial y motor de incentivos</h3>
+        <p>
+          El núcleo analítico emplea un modelo de GradientBoosting (LightGBM) entrenado sobre datos históricos de ocupación para estimar la demanda futura de cada estación. A partir de estas predicciones, el módulo calculador de recompensas evalúa qué estaciones están en riesgo crítico de vaciarse o saturarse y asigna incentivos dinámicos por retirar o devolver bicicletas en esos puntos.
+        </p>
+
+        <h3>Aplicación móvil y plataforma web</h3>
+        <ul>
+          <li>Aplicación móvil: pensada para el ciclista en movimiento, muestra mapas interactivos en tiempo real con la disponibilidad de cada estación y resalta las estaciones con recompensa activa para guiar sus viajes.</li>
+          <li>Dashboard web: permite a los operadores monitorear la red completa mediante mapas geográficos y mapas de calor (heatmaps), consultar gráficas de ocupación histórica y validar el impacto del balanceo.</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="detail-section">
+      <h2>Tecnologías empleadas</h2>
+      <div class="tech-group">
+        <p class="tech-group-title">Inteligencia artificial</p>
+        <div class="tech-tags">
+          <span class="tech-tag tech-tag--violet">Python</span>
+          <span class="tech-tag tech-tag--rose">LightGBM (GradientBoosting)</span>
+          <span class="tech-tag tech-tag--violet">NumPy</span>
+          <span class="tech-tag tech-tag--rose">Modelado predictivo de demanda</span>
+        </div>
+      </div>
+      <div class="tech-group">
+        <p class="tech-group-title">Frontend web y desarrollo móvil</p>
+        <div class="tech-tags">
+          <span class="tech-tag tech-tag--rose">React 19</span>
+          <span class="tech-tag tech-tag--violet">Vite 8 y Tailwind CSS</span>
+          <span class="tech-tag tech-tag--rose">Leaflet y Leaflet.heat</span>
+          <span class="tech-tag tech-tag--violet">Recharts y Axios</span>
+          <span class="tech-tag tech-tag--rose">React Native y Expo SDK 58</span>
+          <span class="tech-tag tech-tag--violet">TypeScript</span>
+          <span class="tech-tag tech-tag--rose">React Native Maps</span>
+        </div>
+      </div>
+      <div class="tech-group">
+        <p class="tech-group-title">Backend, datos y herramientas</p>
+        <div class="tech-tags">
+          <span class="tech-tag tech-tag--violet">FastAPI y Uvicorn</span>
+          <span class="tech-tag tech-tag--rose">Pydantic v2</span>
+          <span class="tech-tag tech-tag--violet">SQLAlchemy 2.0 y SQLite</span>
+          <span class="tech-tag tech-tag--rose">Pytest y HTTPX</span>
+          <span class="tech-tag tech-tag--violet">Git y GitHub</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Imágenes de funcionamiento</h2>
+      <div class="gallery-grid">
+        <figure class="gallery-card">
+          <img src="../assets/images/proyecto-voxa.jpg" alt="Dashboard web de BIA (ejemplo)" />
+          <figcaption>01 · Dashboard operativo con mapas de calor y ocupación (imagen de ejemplo)</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="../assets/images/proyecto-deep-bug.jpg" alt="Predicción de demanda en BIA (ejemplo)" />
+          <figcaption>02 · Predicción LightGBM y módulo de recompensas (imagen de ejemplo)</figcaption>
+        </figure>
+      </div>
+    </section>
+  </div>
+
+  <footer class="container site-footer">
+    <span>© 2026 Desire Cuevas Romero · Ingeniera en Inteligencia Artificial</span>
+    <div class="footer-links">
+      <a href="mailto:desirecuevas.00107@gmail.com">desirecuevas.00107@gmail.com</a>
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

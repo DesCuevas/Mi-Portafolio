@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Check-In — Desire Cuevas Romero</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="detail-topbar">
+      <a href="../index.html#proyectos" class="btn btn-outline-rose">← Volver a proyectos</a>
+      <div class="detail-actions">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-violet">Código en GitHub</a>
+        <a href="#demo" class="btn btn-primary btn-primary-violet">Abrir Demo en vivo ↗</a>
+      </div>
+    </div>
+
+    <header class="detail-hero">
+      <p class="project-meta">SaaS Multi-Tenant · Biometría &amp; Cloud</p>
+      <h1 class="detail-title">Digital Check-In</h1>
+      <p class="detail-lead">
+        Plataforma SaaS multi-tenant orientada al control y gestión de asistencia laboral, con aplicación móvil biométrica, consola administrativa y reportes automáticos en PDF y Excel.
+      </p>
+
+      <div class="tech-tags">
+        <span class="tech-tag tech-tag--violet">React 19</span>
+        <span class="tech-tag tech-tag--rose">TypeScript</span>
+        <span class="tech-tag tech-tag--violet">React Native</span>
+        <span class="tech-tag tech-tag--rose">Python &amp; FastAPI</span>
+        <span class="tech-tag tech-tag--violet">PostgreSQL</span>
+        <span class="tech-tag tech-tag--rose">Docker</span>
+        <span class="tech-tag tech-tag--violet">AWS EC2 / Amplify</span>
+      </div>
+
+      <div id="demo" class="demo-callout">
+        <div>
+          <strong>Demo interactiva: </strong>
+          <span class="demo-callout-url">https://digital-checkin-demo.ejemplo.dev (reemplazar por tu enlace)</span>
+        </div>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-violet">Ir a la demo ↗</a>
+      </div>
+    </header>
+
+    <section class="detail-section">
+      <h2>Video de funcionamiento</h2>
+      <div class="video-frame">
+        <img src="../assets/images/proyecto-deep-bug.jpg" alt="Vista previa del video de Digital Check-In (ejemplo)" />
+        <div class="video-play-badge">
+          <div class="video-play-circle" aria-hidden="true">▶</div>
+          <span class="video-note">Espacio reservado para video demostrativo de Digital Check-In (.mp4 o YouTube/Loom)</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="detail-grid-2">
+      <section class="detail-section">
+        <h2>Descripción general</h2>
+        <p>
+          Digital Check-In es un sistema computacional diseñado para sustituir relojes checadores físicos y hojas de cálculo manuales por una plataforma centralizada capaz de atender a múltiples organizaciones de manera simultánea y aislada (multi-tenant).
+        </p>
+        <p>
+          El proyecto está compuesto por tres módulos principales: una aplicación móvil para que los empleados registren su jornada, una plataforma web para administración y supervisión, y un backend robusto en la nube encargado de la seguridad, auditoría y generación de reportes.
+        </p>
+
+        <h3>Propósito e impacto</h3>
+        <p>
+          Digital Check-In reduce costos de hardware en empresas con equipos presenciales o en campo, automatiza el cierre de nómina y asistencia mediante reportes instantáneos y garantiza trazabilidad confiable de cada jornada laboral.
+        </p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Módulos, seguridad y despliegue</h2>
+        <h3>Aplicación móvil</h3>
+        <p>
+          Facilita el registro rápido de entradas, pausas y salidas directamente desde el teléfono del colaborador. Incorpora soporte de autenticación biométrica local del dispositivo y captura de evidencia fotográfica cuando las políticas de la empresa lo requieren, reduciendo la suplantación de identidad en los registros.
+        </p>
+
+        <h3>Plataforma web y perfiles de usuario</h3>
+        <ul>
+          <li>Root (Superadministrador): da de alta nuevas empresas clientes, supervisa el estado global de la plataforma y administra configuraciones por organización.</li>
+          <li>Administrador / RR. HH.: gestiona empleados, turnos, incidencias y exporta reportes históricos de asistencia en formatos PDF y Excel.</li>
+        </ul>
+
+        <h3>Integración, seguridad y despliegue</h3>
+        <p>
+          El backend garantiza el aislamiento estricto entre empresas mediante tokens JWT, control de tasa de peticiones (rate limiting), migraciones versionadas de base de datos y almacenamiento de archivos en la nube. Toda la infraestructura se despliega de forma reproducible con contenedores Docker y HTTPS automático.
+        </p>
+      </section>
+    </div>
+
+    <section class="detail-section">
+      <h2>Tecnologías empleadas</h2>
+      <div class="tech-group">
+        <p class="tech-group-title">Frontend web y desarrollo móvil</p>
+        <div class="tech-tags">
+          <span class="tech-tag tech-tag--violet">React 19</span>
+          <span class="tech-tag tech-tag--rose">TypeScript</span>
+          <span class="tech-tag tech-tag--violet">Vite 8 y React Router 7</span>
+          <span class="tech-tag tech-tag--rose">SheetJS (xlsx) y Lucide React</span>
+          <span class="tech-tag tech-tag--violet">Nginx</span>
+          <span class="tech-tag tech-tag--rose">React Native y Expo SDK 58</span>
+          <span class="tech-tag tech-tag--violet">Expo Local Authentication (Biometría)</span>
+          <span class="tech-tag tech-tag--rose">Expo Image Picker</span>
+        </div>
+      </div>
+      <div class="tech-group">
+        <p class="tech-group-title">Backend y almacenamiento</p>
+        <div class="tech-tags">
+          <span class="tech-tag tech-tag--rose">Python, FastAPI y Uvicorn</span>
+          <span class="tech-tag tech-tag--violet">PostgreSQL (psycopg)</span>
+          <span class="tech-tag tech-tag--rose">SQLAlchemy 2.0 y Alembic</span>
+          <span class="tech-tag tech-tag--violet">PyJWT, bcrypt y SlowAPI</span>
+          <span class="tech-tag tech-tag--rose">ReportLab (PDF) y OpenPyXL (Excel)</span>
+          <span class="tech-tag tech-tag--violet">AWS Boto3</span>
+        </div>
+      </div>
+      <div class="tech-group">
+        <p class="tech-group-title">Infraestructura y herramientas</p>
+        <div class="tech-tags">
+          <span class="tech-tag tech-tag--violet">Docker y Docker Compose</span>
+          <span class="tech-tag tech-tag--rose">Caddy (HTTPS automático)</span>
+          <span class="tech-tag tech-tag--violet">AWS EC2 y AWS Amplify</span>
+          <span class="tech-tag tech-tag--rose">Pytest, Git y GitHub</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Imágenes de funcionamiento</h2>
+      <div class="gallery-grid">
+        <figure class="gallery-card">
+          <img src="../assets/images/proyecto-deep-bug.jpg" alt="Consola administrativa de Digital Check-In (ejemplo)" />
+          <figcaption>01 · Consola multi-tenant y gestión de incidencias (imagen de ejemplo)</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="../assets/images/proyecto-voxa.jpg" alt="Reportes PDF y Excel en Digital Check-In (ejemplo)" />
+          <figcaption>02 · Exportación automatizada de asistencia en PDF y Excel (imagen de ejemplo)</figcaption>
+        </figure>
+      </div>
+    </section>
+  </div>
+
+  <footer class="container site-footer">
+    <span>© 2026 Desire Cuevas Romero · Ingeniera en Inteligencia Artificial</span>
+    <div class="footer-links">
+      <a href="mailto:desirecuevas.00107@gmail.com">desirecuevas.00107@gmail.com</a>
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>
