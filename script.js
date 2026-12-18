@@ -1,5 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
-  // 1. ScrollSpy para las pestañas del header
+  // 1. ScrollSpy + Header compacto al desplazar
+  const siteHeader = document.querySelector(".site-header");
   const navLinks = Array.from(document.querySelectorAll(".nav-links .nav-link"));
   const sections = navLinks
     .map((link) => {
@@ -11,6 +12,10 @@ document.addEventListener("DOMContentLoaded", () => {
     .filter(Boolean);
 
   const updateActiveNav = () => {
+    if (siteHeader) {
+      siteHeader.classList.toggle("is-scrolled", window.scrollY > 24);
+    }
+
     if (sections.length === 0) return;
 
     const scrollBottom = window.scrollY + window.innerHeight;
