@@ -59,7 +59,14 @@ img {
 
 /* Header / Navbar */
 .site-header {
-  padding: 28px 0 18px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 20px 0;
+  background-color: rgba(250, 247, 248, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-subtle);
 }
 
 .nav-bar {
@@ -72,18 +79,9 @@ img {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
   font-size: 1.2rem;
   font-weight: 700;
   color: var(--text-primary);
-}
-
-.brand-dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background-color: var(--accent-rose);
-  display: inline-block;
 }
 
 .nav-links {
@@ -256,7 +254,7 @@ img {
   font-size: 1rem;
   font-style: italic;
   color: var(--text-secondary);
-  max-width: 68ch;
+  width: 100%;
 }
 
 /* Project Cards */
@@ -293,9 +291,33 @@ img {
 .project-card-header {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
-  gap: 16px;
-  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.project-logo-box {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+  border-radius: 18px;
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 8px 22px rgba(35, 25, 38, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-size: 0.72rem;
+  font-style: italic;
+  color: var(--text-muted);
+  text-align: center;
+  padding: 6px;
+}
+
+.project-logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .project-meta {
@@ -495,6 +517,43 @@ img {
 
 .detail-hero {
   padding: 16px 0 32px;
+}
+
+.detail-hero-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 36px;
+}
+
+.detail-hero-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.detail-logo-box {
+  width: 164px;
+  height: 164px;
+  flex-shrink: 0;
+  border-radius: 24px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 12px 30px rgba(35, 25, 38, 0.09);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--text-muted);
+  text-align: center;
+  padding: 12px;
+}
+
+.detail-logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .detail-title {
@@ -730,6 +789,16 @@ img {
   .detail-grid-2,
   .gallery-grid {
     grid-template-columns: 1fr;
+  }
+
+  .detail-hero-grid {
+    flex-direction: column-reverse;
+    gap: 20px;
+  }
+
+  .detail-logo-box {
+    width: 112px;
+    height: 112px;
   }
 
   .detail-section {
